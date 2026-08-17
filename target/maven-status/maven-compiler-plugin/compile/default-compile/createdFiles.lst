@@ -1,0 +1,5 @@
+com\example\faculty\repository\FacultyRepository.class
+com\example\faculty\config\DataInitializer.class
+com\example\faculty\controller\FacultyController.class
+com\example\faculty\FacultyApplication.class
+com\example\faculty\model\Faculty.class
